@@ -4,7 +4,7 @@
   <a href="https://github.com/chaturvedikhyati">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/khyati-chaturvedi/">
+  <a href="https://www.linkedin.com/in/khyati-chaturvedi-231b733a2/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
@@ -365,3 +365,4 @@ Found a bug or have suggestions? Open an [issue](https://github.com/chaturvedikh
 ---
 
 <p align="center">Built with ❤️ and Vanilla JavaScript for the Planet 🌱</p>
+- LinkedIn: [linkedin.com/in/khyati-chaturvedi-231b733a2](https://www.linkedin.com/in/khyati-chaturvedi-231b733a2/)
