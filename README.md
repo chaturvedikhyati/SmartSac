@@ -353,7 +353,7 @@ SmartSac Frontend is provided as-is for the SmartSac project.
 **Khyati Chaturvedi**
 
 - GitHub: [@chaturvedikhyati](https://github.com/chaturvedikhyati)
-- LinkedIn: [linkedin.com/in/khyati-chaturvedi](https://www.linkedin.com/in/khyati-chaturvedi/)
+- LinkedIn: [linkedin.com/in/khyati-chaturvedi-231b733a2](https://www.linkedin.com/in/khyati-chaturvedi-231b733a2/)
 - Repository: [SmartSac](https://github.com/chaturvedikhyati/SmartSac)
 
 ---
@@ -365,4 +365,3 @@ Found a bug or have suggestions? Open an [issue](https://github.com/chaturvedikh
 ---
 
 <p align="center">Built with ❤️ and Vanilla JavaScript for the Planet 🌱</p>
-- LinkedIn: [linkedin.com/in/khyati-chaturvedi-231b733a2](https://www.linkedin.com/in/khyati-chaturvedi-231b733a2/)
